@@ -32,6 +32,18 @@ artifacts:
   collections/ariba-sourcing-groups-api.postman_collection.json:
     method: derived
     evidence: openapi/ariba-sourcing-groups-api
+  conformance/ariba-sourcing-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/ariba-sourcing-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/ariba-sourcing-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  errors/ariba-sourcing-problem-types.yml:
+    method: searched
+    evidence: declared in the artifact
   examples/external-approval-api-approvable-document-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -71,6 +83,21 @@ artifacts:
   finops/ariba-sourcing-finops.yml:
     method: generated
     evidence: declared in the artifact
+  heartbeat/2026-11-27.yml:
+    method: unknown
+    evidence: no authorship recorded
+  hosts/ariba-sourcing-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
+  integrations/_index.yml:
+    method: generated
+    evidence: carries an API Evangelist house phrase
+  integrations/ariba-sourcing-integration-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  json-ld/ariba-sourcing-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
   json-ld/ariba-sourcing-external-approval-api-context.jsonld:
     method: unknown
     evidence: no authorship recorded
@@ -152,7 +179,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-13T214628.yml:
+  kin/checks-2026-11-28T064118.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -227,9 +254,21 @@ artifacts:
   kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-21T055149.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/ariba-sourcing-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
   llms/ariba-sourcing-llms-probe.yml:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
+  mcp/ariba-sourcing-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/ariba-sourcing-approval-tasks-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -239,6 +278,9 @@ artifacts:
   openapi/ariba-sourcing-groups-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  patterns/ariba-sourcing-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/ariba-sourcing-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
@@ -255,9 +297,12 @@ artifacts:
     method: harvested
     evidence: declared in the artifact
   rate-limits/ariba-sourcing-rate-limits.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   rules/ariba-sourcing-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/ariba-sourcing-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/ariba-sourcing-spectral-rules.yml:
@@ -272,6 +317,30 @@ artifacts:
   security/ariba-sourcing-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/ariba-sourcing-process-pending-approvals.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/ariba-sourcing-sync-approval-changes.md:
+    method: generated
+    evidence: declared in the artifact
+  vendors/ariba-sourcing-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
   vocabulary/ariba-sourcing-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/ariba-sourcing-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/ariba-sourcing-help-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/ariba-sourcing-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/ariba-sourcing-well-known.yml:
     method: unknown
     evidence: no authorship recorded
